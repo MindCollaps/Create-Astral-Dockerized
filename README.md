@@ -23,6 +23,8 @@ Environment variables:
 - `MEMORY` - JVM heap size, defaults to `4G`. Modpacks are memory hungry; raise this if the server struggles.
 - `MODPACK_REPO` - GitHub `owner/repo` to pull the modpack release from. Defaults to `Laskyyy/Create-Astral`;
   override at build time with `--build-arg MODPACK_REPO=...` to point at a fork.
+- `CF_SLUG` - CurseForge modpack slug (`create-astral`). AUTO_CURSEFORGE requires this identifier even though
+  the actual modpack content comes from the GitHub-sourced zip, not a CurseForge download.
 - `CF_API_KEY` - optional CurseForge API key for downloading individual mod files. The base image ships with
   a default key; set your own from https://console.curseforge.com/ if you hit rate limits.
 - `CF_MODPACK_ZIP` - optional. If set, skips the GitHub lookup and uses this path (inside the container) as
